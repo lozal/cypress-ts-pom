@@ -1,0 +1,25 @@
+# Node.js dependencies
+node_modules/
+
+# Cypress
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+
+# TypeScript build artifacts
+dist/
+out/
+*.tsbuildinfo
+
+# VS Code / JetBrains IDEs
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS-specific
+.DS_Store
+Thumbs.db
